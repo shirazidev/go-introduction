@@ -2,7 +2,7 @@ package main
 
 import "fmt"
 
-func main() {
+func lMaps() {
 	playerJerseys := map[string]int{
 		"Messi":   10,
 		"Ronaldo": 7,
@@ -24,7 +24,7 @@ func main() {
 
 	// deleting a object from map
 	delete(playerJerseys, "Messi")
-	fmt.Println(playerJerseys, "\n")
+	fmt.Println(playerJerseys)
 
 	//	Iterating a map
 	for name, jersey := range playerJerseys {

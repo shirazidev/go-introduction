@@ -2,7 +2,7 @@ package main
 
 import "fmt"
 
-func main() {
+func mMap() {
 	ages := make(map[string]int)
 	ages["Alice"] = 30
 	ages["Bob"] = 40

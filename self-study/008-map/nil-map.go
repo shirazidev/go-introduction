@@ -8,7 +8,7 @@ import "fmt"
 	This should be used to return empty maps.
 */
 
-func main() {
+func nilMap() {
 	var ages map[string]int
 	fmt.Println(ages)
 	fmt.Println(ages == nil)
